@@ -110,6 +110,10 @@ app.use((err, req, res, next) => {
 });
 
 if (require.main === module) {
+  // On hosts where the database file starts empty (such as a free Render service), load the demo data once
+  if (process.env.AUTO_SEED === 'true' && db.prepare('SELECT COUNT(*) AS n FROM users').get().n === 0) {
+    require('./db/seed');
+  }
   const port = process.env.PORT || 3000;
   app.listen(port, () => console.log(`Running on http://localhost:${port}`));
 }
