@@ -5,9 +5,6 @@ A web app that helps young professionals see where their money goes each month a
 - **Student:** Bryslon Van Rooyen, 20231843
 - **Project:** Project 1: Personal Budget Tracker
 - **Repository:** https://github.com/bryslon-vr/BVR_BudgetTracker.git 
-- **Live demo (optional):** [link, or "not deployed"]
-
-![Dashboard](docs/dashboard.png)
 
 ## Features
 
